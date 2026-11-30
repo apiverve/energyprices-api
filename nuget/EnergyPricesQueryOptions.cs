@@ -11,7 +11,7 @@ namespace APIVerve.API.EnergyPrices
     public class EnergyPricesQueryOptions
     {
         /// <summary>
-        /// Benchmark to price, or a comma-separated list (paid plans), or all. Defaults to wti.
+        /// Benchmark to price, or a comma-separated list (paid plans), or all. Defaults to wti. Ids: wti, brent, henryhub, gasoline_nyh, gasoline_gulf, rbob_la, ulsd_nyh, ulsd_gulf, carbdiesel_la, heatingoil, propane, jetfuel. Common names work too: crude or oil (wti), natural gas, natgas or henry hub (henryhub), gasoline (gasoline_nyh), diesel or ulsd (ulsd_nyh), heating oil, jet fuel or kerosene (jetfuel).
         /// </summary>
         [JsonProperty("benchmark")]
         public string Benchmark { get; set; }
