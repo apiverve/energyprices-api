@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/energyprices?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [benchmark] - Benchmark to price, or a comma-separated list (paid plans), or all. Defaults to wti.
+/// * [benchmark] - Benchmark to price, or a comma-separated list (paid plans), or all. Defaults to wti. Ids: wti, brent, henryhub, gasoline_nyh, gasoline_gulf, rbob_la, ulsd_nyh, ulsd_gulf, carbdiesel_la, heatingoil, propane, jetfuel. Common names work too: crude or oil (wti), natural gas, natgas or henry hub (henryhub), gasoline (gasoline_nyh), diesel or ulsd (ulsd_nyh), heating oil, jet fuel or kerosene (jetfuel).
 /// * [unit] - Unit to price per: barrel, gallon or liter for crude and refined products; mmbtu, therm or mwh for natural gas. Defaults to each benchmark's published unit.
 /// * [date] - Date to look up (YYYY-MM-DD). Returns the close on that day, or the latest trading day before it. Omit for the latest close. [format: date]
 /// * [history] - Include a price series ending at the returned date: daily closes or the last close of each week.
